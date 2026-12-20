@@ -1,0 +1,10 @@
+{
+  "name": "omniroute-telegram",
+  "type": "module",
+  "engines": { "node": ">=22.22.2" },
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "grammy": "^1.30.0",
+    "omniroute": "latest"
+  }
+}
