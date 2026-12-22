@@ -2,9 +2,16 @@
   "name": "omniroute-telegram",
   "type": "module",
   "engines": { "node": ">=22.22.2" },
-  "scripts": { "start": "node index.js" },
+  "scripts": {
+    "start": "node index.js",
+    "preview": "node --no-warnings --experimental-vm-modules dev/preview.mjs",
+    "test": "node --no-warnings --experimental-vm-modules --test"
+  },
   "dependencies": {
     "grammy": "^1.30.0",
     "omniroute": "latest"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
   }
 }

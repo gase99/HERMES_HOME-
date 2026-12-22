@@ -1,0 +1,6 @@
+node_modules/
+# توکن CLI و وضعیت محلی tgcloud
+.tgcloud/
+# فایل موقتِ کلید (REPORT.md را ببین)
+setup.local.json5
+.env
