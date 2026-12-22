@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "static": {
+    // فرانت‌اند بیلد ندارد؛ همین پوشه عیناً منتشر می‌شود.
+    "source": "public",
+    // نام فایل‌ها هش ندارد، پس مرورگر باید هر بار تازگی‌شان را بپرسد.
+    "headers": [
+      { "path": "/*", "set": { "Cache-Control": "no-cache" } },
+      { "path": "/fonts/*", "set": { "Cache-Control": "public, max-age=2592000" } }
+    ]
+  }
+}
